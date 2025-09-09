@@ -5,6 +5,8 @@
 
 - 🔭 I’m currently open to work.
 - 🌱 I’m currently learning a lot of things
+- 📫 <a href="https://sites.google.com/view/gizem-kaya/home" target="_self">
+Personal website</a>
 - 💬 You can reach me at gizemkayacv@gmail.com
 
 ---
